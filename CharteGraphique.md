@@ -17,7 +17,7 @@ Font: Lato
 
 ## Bouttons
 - Style Outline
-- Background : #28252f
+- Background : #C68F0C
 
 ## Notre logo
  ![Logo DWWM2](https://cdn.discordapp.com/attachments/623834014767251459/644437895385710593/logonath.png)
