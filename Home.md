@@ -1,6 +1,8 @@
 Bienvenue sur le Wiki de notre web-agency !
 
-Présentation: nous somme en cour de création d'un site vitrine pour présenté notre savoir-faire dans le domaine du développement web ainsi que web mobile.
+# Présentation 
+
+Nous somme en cour de création d'un site vitrine pour présenté notre savoir-faire dans le domaine du développement web ainsi que web mobile.
 
 Se projet est né d'une volontés commune des 8 acteurs de la formation DWWM2 (Développement Web, Web mobile) du var.
 
