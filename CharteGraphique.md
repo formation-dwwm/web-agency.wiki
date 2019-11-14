@@ -7,8 +7,8 @@
 Font: Lato
 
 - mobile :
-h1 font size : 36px;
-h2 font size : 24px;
-font size : 20px;
+- h1 font size : 36px;
+- h2 font size : 24px;
+- font size : 20px;
 
 [retour](https://github.com/formation-dwwm/web-agency/wiki)
