@@ -1,9 +1,10 @@
 ## Couleurs de base
-- BackGround #e9e3db
-- #000000
-- #ffffff
-- #28252f
-- les Liens #FF9A19
+- Primary #ffffff
+- Secondary #e9e3db
+- Warning #000000
+- Danger #FF9A19 (Liens)
+- Info #C68F0C
+- Dark #28252f
 
 ## La Typo
 
