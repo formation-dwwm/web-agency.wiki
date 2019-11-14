@@ -7,3 +7,5 @@ Nous somme en cour de création d'un site vitrine pour présenté notre savoir-f
 Se projet est né d'une volontés commune des 8 acteurs de la formation DWWM2 (Développement Web, Web mobile) du var.
 
 [Notre charte graphique](https://github.com/formation-dwwm/web-agency/wiki/CharteGraphique)
+
+[Notre jekyll](https://github.com/formation-dwwm/web-agency/wiki/Jekyll)
