@@ -1,6 +1,8 @@
 # Includes
-- navBar
-- footer
-- etiquettes de services
-- cartes de portfolio
-- cartes de team
+- Head
+- NavBar
+- NavBarBlog
+- Footer
+- Etiquettes de services
+- Cartes de portfolio
+- Cartes de team
