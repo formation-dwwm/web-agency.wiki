@@ -1,10 +1,10 @@
 ## Couleurs de base
-- Primary #ffffff
-- Secondary #e9e3db
-- Warning #000000
+- Primary #ffffff (Blanc)
+- Secondary #e9e3db (Background)
+- Warning #000000 (noir)
 - Danger #FF9A19 (Liens)
-- Info #C68F0C
-- Dark #28252f
+- Info #C68F0C(Moutarde)
+- Dark #28252f(noir bleu nuit violet)
 
 ## La Typo
 
