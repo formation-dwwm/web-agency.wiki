@@ -16,4 +16,4 @@
 
 
 ## Object path: 
-Slash (/) is already in baseurl so for make it conventionally, everybody calls object path without slash infront, for example: href="{{" assets/img/logo.png" | relative_url }}". 
+example: href="{{" ./assets/img/logo.png" | relative_url }}". 
