@@ -1,5 +1,10 @@
 # Définition des différents Tags du Blog.
 
+## Utilisation
+Ils servent à afficher le thème des articles du blog ainsi que de les répertoriés pour pouvoir faciliter les recherches et rendre plus visible les thèmes associer aux articles.
+
+il est possible de mettre plusieurs tags sur un même article.
+
 ## Tags
 - HTML `<span class="badge badge-pill badge-primary">HTML</span>`
 Permet d'affiché un tags pour le contenu HTML
